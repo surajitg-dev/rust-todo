@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root { --ink: #17233c; --muted: #748099; --accent: #6258e8; --canvas: #f5f7fc; }
+body { background: var(--canvas); color: var(--ink); font-family: 'DM Sans', sans-serif; min-height: 100vh; }
+h1, h2, h3, .navbar-brand { font-family: 'Manrope', sans-serif; }
+.navbar { background: #fff; }
+.brand-mark { display: inline-grid; place-items: center; width: 34px; height: 34px; margin-right: .55rem; border-radius: 11px; background: var(--accent); color: #fff; font-weight: 800; }
+.btn-primary { --bs-btn-bg: var(--accent); --bs-btn-border-color: var(--accent); --bs-btn-hover-bg: #5147d3; --bs-btn-hover-border-color: #5147d3; }
+.todo-card { border: 0; border-radius: 18px; box-shadow: 0 12px 40px rgba(27, 38, 70, .07); }
+.todo-row { border-bottom: 1px solid #eef0f6; }
+.todo-row:last-child { border-bottom: 0; }
+.list-chip { border-radius: 999px; }
+.task-done { color: #98a1b3; text-decoration: line-through; }
